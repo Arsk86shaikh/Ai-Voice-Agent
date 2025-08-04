@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Voice Agent - Day 3</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- 🔮 Custom AI-Themed Animated SVG -->
+    <div class="svg-animation">
+      <svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="90" cy="90" r="80" fill="none" stroke="#6a1b9a" stroke-width="3" stroke-dasharray="15 10">
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate"
+            from="0 90 90" to="360 90 90" dur="6s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="90" cy="90" r="60" fill="none" stroke="#d81b60" stroke-width="2" stroke-dasharray="5 5">
+          <animateTransform attributeName="transform" attributeType="XML" type="rotate"
+            from="360 90 90" to="0 90 90" dur="8s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="90" cy="90" r="10" fill="#6a1b9a">
+          <animate attributeName="r" values="10;14;10" dur="2s" repeatCount="indefinite" />
+        </circle>
+      </svg>
+    </div>
+
+    <h1>🔊 Murf AI Voice Agent</h1>
+
+    <form id="tts-form">
+      <label for="text">Enter Text to Convert Voice:</label><br />
+      <textarea
+        id="text"
+        name="text"
+        rows="4"
+        placeholder="Type something like: 'Hello, welcome to Murf AI!'"
+        required
+      ></textarea><br />
+      <button type="submit">Generate Voice</button>
+    </form>
+
+    <div id="player-section" style="display: none">
+      <h3>🎧 Listen Below:</h3>
+      <audio id="audio-player" controls></audio>
+    </div>
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
